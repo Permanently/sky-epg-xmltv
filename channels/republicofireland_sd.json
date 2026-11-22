@@ -439,6 +439,10 @@
     "icon": null,
     "sid": "4460"
   },
+  "MockingjayHD": {
+    "icon": null,
+    "sid": "4033"
+  },
   "More4": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png",
     "sid": "3360"
@@ -730,10 +734,6 @@
   "Sky Kids HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png",
     "sid": "1147"
-  },
-  "Sky M:I HD": {
-    "icon": null,
-    "sid": "4033"
   },
   "Sky Mix HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-mix-uk.png",
