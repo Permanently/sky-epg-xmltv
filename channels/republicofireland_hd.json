@@ -439,10 +439,6 @@
     "icon": null,
     "sid": "4460"
   },
-  "MockingjayHD": {
-    "icon": null,
-    "sid": "4033"
-  },
   "More4": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png",
     "sid": "3360"
@@ -902,6 +898,10 @@
   "SonLife": {
     "icon": null,
     "sid": "3392"
+  },
+  "Spider-Man HD": {
+    "icon": null,
+    "sid": "4033"
   },
   "Star Bharat": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-in.png",
