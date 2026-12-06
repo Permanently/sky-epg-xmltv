@@ -283,6 +283,10 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/faith-world-tv-int.png",
     "sid": "4404"
   },
+  "Favourites HD": {
+    "icon": null,
+    "sid": "4015"
+  },
   "Film4": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hungary/film4-hu.png",
     "sid": "1073"
@@ -491,12 +495,8 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-uk.png",
     "sid": "4039"
   },
-  "Nick SpongeBob": {
-    "icon": null,
-    "sid": "5527"
-  },
-  "NickJrPeppa": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-peppa-uk.png",
+  "Nick Jr. Too": {
+    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-too-uk.png",
     "sid": "5192"
   },
   "Nickelodeon": {
@@ -510,6 +510,10 @@
   "NickelodeonHD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png",
     "sid": "4069"
+  },
+  "Nicktoons": {
+    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-toons-uk.png",
+    "sid": "5527"
   },
   "Noor TV": {
     "icon": null,
@@ -667,10 +671,6 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png",
     "sid": "1100"
   },
-  "Sky Action HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png",
-    "sid": "4014"
-  },
   "Sky Arts": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png",
     "sid": "1752"
@@ -714,10 +714,6 @@
   "Sky Family HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-family-uk.png",
     "sid": "4018"
-  },
-  "Sky Greats HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-greats-uk.png",
-    "sid": "4015"
   },
   "Sky History": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-history-uk.png",
@@ -782,6 +778,10 @@
   "Sky Witness HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-witness-uk.png",
     "sid": "3051"
+  },
+  "SkyAnimationHD": {
+    "icon": null,
+    "sid": "4033"
   },
   "SkyDocmntrsHD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-documentaries-uk.png",
@@ -899,10 +899,6 @@
     "icon": null,
     "sid": "3392"
   },
-  "Spider-Man HD": {
-    "icon": null,
-    "sid": "4033"
-  },
   "Star Bharat": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-in.png",
     "sid": "3608"
@@ -1014,6 +1010,10 @@
   "Together": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/together-tv-uk.png",
     "sid": "1872"
+  },
+  "TransformersHD": {
+    "icon": null,
+    "sid": "4014"
   },
   "Travelxp": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-africa/travelxp-afr.png",
