@@ -1063,9 +1063,9 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-drama-uk.png",
     "sid": "4016"
   },
-  "Sky Family HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-family-uk.png",
-    "sid": "4018"
+  "Sky Fast HD": {
+    "icon": null,
+    "sid": "4014"
   },
   "Sky History": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-history-uk.png",
@@ -1143,6 +1143,10 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-documentaries-uk.png",
     "sid": "1127"
   },
+  "SkyJumanjiHD": {
+    "icon": null,
+    "sid": "4018"
+  },
   "SkyNewsArabia": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/sky-news-arabia-mea.png",
     "sid": "4645"
@@ -1151,13 +1155,13 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-premiere-uk.png",
     "sid": "4021"
   },
+  "SkySp DartsHD": {
+    "icon": null,
+    "sid": "3835"
+  },
   "SkySp F'ball HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-football-uk.png",
     "sid": "3939"
-  },
-  "SkySp F1 HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-f1-uk.png",
-    "sid": "3835"
   },
   "SkySp Golf HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-golf-uk.png",
@@ -1330,10 +1334,6 @@
   "Together": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/together-tv-uk.png",
     "sid": "1872"
-  },
-  "TransformersHD": {
-    "icon": null,
-    "sid": "4014"
   },
   "Travelxp": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-africa/travelxp-afr.png",
