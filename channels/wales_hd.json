@@ -403,10 +403,6 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/colors-rishtey-uk.png",
     "sid": "3916"
   },
-  "ComedyCent+1": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-plus-uk.png",
-    "sid": "3802"
-  },
   "ComedyCentHD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-uk.png",
     "sid": "4056"
@@ -426,10 +422,6 @@
   "Crime+Inv HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/crime-and-investigation-uk.png",
     "sid": "4088"
-  },
-  "Crime+Inv+1": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/crime-and-investigation-plus-uk.png",
-    "sid": "3620"
   },
   "Cruise1st.tv": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cruise-1st-tv-uk.png",
@@ -771,6 +763,10 @@
     "icon": null,
     "sid": "4460"
   },
+  "MockingjayHD": {
+    "icon": null,
+    "sid": "4017"
+  },
   "More4": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png",
     "sid": "3340"
@@ -839,10 +835,6 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/national-geographic-wild-uk.png",
     "sid": "4025"
   },
-  "Nick Jr+1": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-plus-uk.png",
-    "sid": "5089"
-  },
   "Nick Jr.": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nick-jr-uk.png",
     "sid": "1857"
@@ -859,10 +851,6 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png",
     "sid": "1846"
   },
-  "Nickelodeon+1": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-plus-uk.png",
-    "sid": "1845"
-  },
   "NickelodeonHD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png",
     "sid": "4069"
@@ -875,10 +863,6 @@
     "icon": null,
     "sid": "3715"
   },
-  "PBC": {
-    "icon": null,
-    "sid": "1011"
-  },
   "PBS America": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/pbs-america-uk.png",
     "sid": "5500"
@@ -886,10 +870,6 @@
   "PCNE Chinese HD": {
     "icon": null,
     "sid": "1140"
-  },
-  "PTC PUNJABI": {
-    "icon": null,
-    "sid": "5715"
   },
   "Panjab Radio": {
     "icon": null,
@@ -1027,6 +1007,10 @@
     "icon": null,
     "sid": "3650"
   },
+  "Sky Action HD": {
+    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png",
+    "sid": "4014"
+  },
   "Sky Arts": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png",
     "sid": "1752"
@@ -1042,6 +1026,10 @@
   "Sky Atlantic HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-atlantic-uk.png",
     "sid": "4053"
+  },
+  "Sky Bourne HD": {
+    "icon": null,
+    "sid": "4062"
   },
   "Sky Christmas HD": {
     "icon": null,
@@ -1062,14 +1050,6 @@
   "Sky Crime HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-crime-uk.png",
     "sid": "1212"
-  },
-  "Sky Drama HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-drama-uk.png",
-    "sid": "4016"
-  },
-  "Sky Fast HD": {
-    "icon": null,
-    "sid": "4014"
   },
   "Sky History": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-history-uk.png",
@@ -1111,10 +1091,6 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-max-uk.png",
     "sid": "4061"
   },
-  "Sky ScFi/HorHD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-sci-fi-and-horror-uk.png",
-    "sid": "4017"
-  },
   "Sky Sci-Fi": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sci-fi-uk.png",
     "sid": "2505"
@@ -1122,10 +1098,6 @@
   "Sky Sci-Fi HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sci-fi-uk.png",
     "sid": "4074"
-  },
-  "Sky Thriller HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-thriller-uk.png",
-    "sid": "4062"
   },
   "Sky Witness": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-witness-uk.png",
@@ -1147,9 +1119,9 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-documentaries-uk.png",
     "sid": "1127"
   },
-  "SkyJumanjiHD": {
+  "SkyHallmark+HD": {
     "icon": null,
-    "sid": "4018"
+    "sid": "4016"
   },
   "SkyNewsArabia": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-middle-east/sky-news-arabia-mea.png",
@@ -1226,6 +1198,10 @@
   "SonLife": {
     "icon": null,
     "sid": "3392"
+  },
+  "Spider-Man HD": {
+    "icon": null,
+    "sid": "4018"
   },
   "Star Bharat": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-in.png",
