@@ -711,6 +711,10 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/ideal-world-uk.png",
     "sid": "1101"
   },
+  "IndianaJonesHD": {
+    "icon": null,
+    "sid": "4014"
+  },
   "Islam Ch Urdu": {
     "icon": null,
     "sid": "5211"
@@ -778,10 +782,6 @@
   "Madani Chnl": {
     "icon": null,
     "sid": "4460"
-  },
-  "MockingjayHD": {
-    "icon": null,
-    "sid": "4017"
   },
   "More4": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png",
@@ -886,6 +886,10 @@
   "PCNE Chinese HD": {
     "icon": null,
     "sid": "1140"
+  },
+  "PTC PUNJABI": {
+    "icon": null,
+    "sid": "5715"
   },
   "Panjab Radio": {
     "icon": null,
@@ -1023,10 +1027,6 @@
     "icon": null,
     "sid": "3650"
   },
-  "Sky Action HD": {
-    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png",
-    "sid": "4014"
-  },
   "Sky Arts": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-arts-uk.png",
     "sid": "1752"
@@ -1042,10 +1042,6 @@
   "Sky Atlantic HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-atlantic-uk.png",
     "sid": "4053"
-  },
-  "Sky Bourne HD": {
-    "icon": null,
-    "sid": "4062"
   },
   "Sky Christmas HD": {
     "icon": null,
@@ -1079,6 +1075,10 @@
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png",
     "sid": "1147"
   },
+  "Sky M:I HD": {
+    "icon": null,
+    "sid": "4062"
+  },
   "Sky Mix HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-mix-uk.png",
     "sid": "1831"
@@ -1106,6 +1106,10 @@
   "Sky One HD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-max-uk.png",
     "sid": "4061"
+  },
+  "Sky ScFi/HorHD": {
+    "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-sci-fi-and-horror-uk.png",
+    "sid": "4017"
   },
   "Sky Sci-Fi": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sci-fi-uk.png",
@@ -1146,6 +1150,10 @@
   "SkyPremiereHD": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-premiere-uk.png",
     "sid": "4021"
+  },
+  "SkyShaunHD": {
+    "icon": null,
+    "sid": "4018"
   },
   "SkySp DartsHD": {
     "icon": null,
@@ -1214,10 +1222,6 @@
   "SonLife": {
     "icon": null,
     "sid": "3392"
-  },
-  "Spider-Man HD": {
-    "icon": null,
-    "sid": "4018"
   },
   "Star Bharat": {
     "icon": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-in.png",
